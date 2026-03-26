@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>heratxd | Bio</title>
+    <style>
+        :root {
+            --bg-color: #0d0d0d;
+            --card-bg: #151515;
+            --text-main: #e0e0e0;
+            --text-dim: #888;
+            --accent: #7d5fff; /* Цвет для тегов */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'JetBrains Mono', monospace, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .avatar-container {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 2px solid var(--accent);
+            object-fit: cover;
+        }
+
+        .status-dot {
+            width: 15px;
+            height: 15px;
+            background: #2ecc71;
+            border-radius: 50%;
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            border: 2px solid var(--bg-color);
+        }
+
+        h1 { font-size: 24px; margin: 10px 0; letter-spacing: 2px; }
+
+        .tags { margin-bottom: 20px; }
+        .tag {
+            background: rgba(125, 95, 255, 0.1);
+            color: var(--accent);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin: 0 5px;
+            border: 1px solid var(--accent);
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #222;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .quote { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--accent); padding-left: 10px; }
+
+        .links a {
+            display: block;
+            background: #1a1a1a;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .links a:hover { border-color: var(--accent); background: #222; }
+
+        .stack-icons { display: flex; justify-content: space-around; margin-top: 20px; opacity: 0.6; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="avatar-container">
+        <img src="твой_аватар.jpg" alt="Avatar" class="avatar">
+        <div class="status-dot"></div>
+    </div>
+
+    <h1>heratxd</h1>
+
+    <div class="tags">
+        <span class="tag">Dev</span>
+        <span class="tag" style="color: #2ecc71; border-color: #2ecc71;">Reseller</span>
+        <span class="tag" style="color: #3498db; border-color: #3498db;">Verified</span>
+    </div>
+
+    <div class="card">
+        <p class="quote">Я — Херат, слуга Юкиношиты</p>
+        <p style="font-size: 13px; color: var(--text-dim);">Добро пожаловать в мой личный архив. Специализируюсь на backend-разработке и перепродаже.</p>
+    </div>
+
+    <div class="links">
+        <a href="https://t.me/твой_тг">Telegram</a>
+        <a href="https://funpay.com/users/твой_id/">FunPay Store</a>
+        <a href="#">Мои проекты</a>
+    </div>
+
+    <div class="stack-icons">
+        <span>AI</span>
+        <span>JS</span>
+        <span>PY</span>
+    </div>
+</div>
+
+</body>
+</html>
